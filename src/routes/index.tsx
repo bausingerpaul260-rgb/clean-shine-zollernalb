@@ -42,15 +42,20 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
-          name: "Bausinger Sabine Dienstleistungsservice",
+          name: CONTACT.name,
           description,
+          telephone: CONTACT.phone,
+          email: CONTACT.email,
           address: {
             "@type": "PostalAddress",
+            streetAddress: CONTACT.street,
+            postalCode: "72379",
             addressLocality: "Hechingen",
             addressRegion: "Baden-Württemberg",
             addressCountry: "DE",
           },
           areaServed: ["Hechingen", "Zollernalbkreis"],
+
           makesOffer: [
             { "@type": "Offer", itemOffered: { "@type": "Service", name: "Gebäudereinigung" } },
             { "@type": "Offer", itemOffered: { "@type": "Service", name: "Staubschutzwand-Bau" } },
