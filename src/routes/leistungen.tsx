@@ -176,6 +176,70 @@ function LeistungenPage() {
             </section>
           ))}
         </div>
+      </div>
+
+      <section
+        id="staubschutz-spezial"
+        className="scroll-mt-28 border-y border-border bg-foreground/[0.03] dark:bg-foreground/[0.06]"
+      >
+        <div className="container-page py-16 sm:py-24">
+          <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+                Spezialisierte Einsatzbereiche
+              </p>
+              <h2 className="mt-4 font-display text-2xl font-extrabold text-foreground sm:text-3xl lg:text-4xl">
+                Staubschutz für anspruchsvolle Bereiche
+              </h2>
+              <p className="mt-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
+                Individuelle Staubschutzlösungen für Bauarbeiten, Räume mit unterschiedlichen
+                Luftdruckverhältnissen und sensible Bereiche der Medizintechnik.
+              </p>
+              <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
+                In solchen Projekten geht es häufig nicht nur um eine einfache Raumtrennung, sondern
+                um eine durchdachte Abschottung und eine kontrollierte Trennung verschiedener
+                Bereiche. Wir betrachten die Situation vor Ort und setzen die Abschottung je nach
+                Anforderung individuell um.
+              </p>
+            </div>
+            <figure className="overflow-hidden rounded-xl border border-border shadow-[var(--shadow-lift)]">
+              <img
+                src={reinraumImage}
+                alt="Staubschutz-Abschottung mit Folienwänden und Reißverschlusstür in einem technischen Produktionsbereich"
+                loading="lazy"
+                width={1280}
+                height={864}
+                className="h-full w-full object-cover"
+              />
+            </figure>
+          </div>
+
+          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {specialAreas.map((area) => (
+              <div
+                key={area.title}
+                className="rounded-xl border border-border bg-card p-6 shadow-[var(--shadow-card)]"
+              >
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-md bg-primary-soft text-primary">
+                  <area.icon className="h-5 w-5" />
+                </span>
+                <h3 className="mt-4 font-display text-base font-bold text-foreground">
+                  {area.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{area.text}</p>
+              </div>
+            ))}
+          </div>
+
+          <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
+            Hinweis: Umfang und Ausführung werden für jedes Projekt individuell abgestimmt. Sprechen
+            Sie uns gerne an, damit wir Ihre Anforderungen gemeinsam besprechen können.
+          </p>
+        </div>
+      </section>
+
+      <div className="container-page pb-16 sm:pb-24">
+
 
         <div className="mt-20 rounded-xl border border-border bg-secondary/60 p-8 text-center sm:p-12">
           <h2 className="font-display text-2xl font-extrabold text-foreground sm:text-3xl">
