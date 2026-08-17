@@ -1,5 +1,16 @@
 import { Link } from "@tanstack/react-router";
-import { MapPin } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
+
+import { CONTACT } from "@/lib/contact";
+
+const pages = [
+  { to: "/", label: "Startseite" },
+  { to: "/leistungen", label: "Leistungen" },
+  { to: "/ueber-uns", label: "Über uns" },
+  { to: "/kontakt", label: "Kontakt" },
+  { to: "/impressum", label: "Impressum" },
+  { to: "/datenschutz", label: "Datenschutz" },
+] as const;
 
 export function SiteFooter() {
   return (
@@ -7,7 +18,7 @@ export function SiteFooter() {
       <div className="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-3">
         <div>
           <p className="font-display text-lg font-extrabold tracking-tight text-foreground">
-            Bausinger Sabine Dienstleistungsservice
+            {CONTACT.name}
           </p>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
             Gebäudereinigung, Staubschutzwand-Bau und Entrümpelung für private und gewerbliche
@@ -16,55 +27,53 @@ export function SiteFooter() {
         </div>
 
         <div>
-          <p className="text-sm font-semibold text-foreground">Leistungen</p>
-          <ul className="mt-4 space-y-2.5 text-sm text-muted-foreground">
-            <li>
-              <Link to="/leistungen" hash="gebaeudereinigung" className="hover:text-foreground">
-                Gebäudereinigung
-              </Link>
+          <p className="text-sm font-semibold text-foreground">Kontakt</p>
+          <ul className="mt-4 space-y-3 text-sm text-muted-foreground">
+            <li className="flex items-start gap-2">
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+              <span>
+                {CONTACT.street} · {CONTACT.city}
+              </span>
             </li>
-            <li>
-              <Link to="/leistungen" hash="staubschutzwand" className="hover:text-foreground">
-                Staubschutzwand-Bau
-              </Link>
+            <li className="flex items-start gap-2">
+              <Phone className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+              <a href={CONTACT.phoneHref} className="hover:text-foreground">
+                {CONTACT.phone}
+              </a>
             </li>
-            <li>
-              <Link to="/leistungen" hash="entruempelung" className="hover:text-foreground">
-                Entrümpelung
-              </Link>
-            </li>
-            <li>
-              <Link to="/ueber-uns" className="hover:text-foreground">
-                Über uns
-              </Link>
+            <li className="flex items-start gap-2">
+              <Mail className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+              <a href={CONTACT.emailHref} className="break-all hover:text-foreground">
+                {CONTACT.email}
+              </a>
             </li>
           </ul>
         </div>
 
         <div>
-          <p className="text-sm font-semibold text-foreground">Kontakt</p>
-          <ul className="mt-4 space-y-2.5 text-sm text-muted-foreground">
-            <li className="flex items-start gap-2">
-              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-              <span>Hechingen, Zollernalbkreis</span>
-            </li>
-            <li>Telefon: [Platzhalter – bitte ergänzen]</li>
-            <li>E-Mail: [Platzhalter – bitte ergänzen]</li>
-            <li>Adresse: [Platzhalter – bitte ergänzen]</li>
+          <p className="text-sm font-semibold text-foreground">Seiten</p>
+          <ul className="mt-4 grid grid-cols-2 gap-2.5 text-sm text-muted-foreground">
+            {pages.map((p) => (
+              <li key={p.to}>
+                <Link to={p.to} className="hover:text-foreground">
+                  {p.label}
+                </Link>
+              </li>
+            ))}
           </ul>
-          <Link
-            to="/kontakt"
-            className="mt-5 inline-flex items-center rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+          <a
+            href={CONTACT.phoneHref}
+            className="mt-6 inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Jetzt Kontakt aufnehmen
-          </Link>
+            <Phone className="h-4 w-4" />
+            Jetzt anrufen
+          </a>
         </div>
       </div>
 
       <div className="border-t border-border">
-        <div className="container-page flex flex-col gap-2 py-5 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Bausinger Sabine Dienstleistungsservice</p>
-          <p>Impressum und Datenschutzerklärung: [Platzhalter – bitte ergänzen]</p>
+        <div className="container-page py-5 text-xs text-muted-foreground">
+          © {new Date().getFullYear()} {CONTACT.name}
         </div>
       </div>
     </footer>
