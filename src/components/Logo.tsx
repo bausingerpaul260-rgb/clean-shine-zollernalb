@@ -1,11 +1,17 @@
 import { Link } from "@tanstack/react-router";
 
+import logoMark from "@/assets/logo-mark.png";
+
 export function Logo({ compact = false }: { compact?: boolean }) {
   return (
     <Link to="/" className="group flex items-center gap-3" aria-label="Zur Startseite">
-      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-primary font-display text-sm font-extrabold tracking-tight text-primary-foreground">
-        BS
-      </span>
+      <img
+        src={logoMark}
+        alt="Logo Bausinger Sabine Dienstleistungsservice"
+        width={816}
+        height={816}
+        className="h-11 w-11 shrink-0 object-contain"
+      />
       <span className="leading-tight">
         <span className="block font-display text-[15px] font-extrabold tracking-tight text-foreground sm:text-base">
           Bausinger Sabine
