@@ -4,6 +4,7 @@ import {
   Building2,
   CheckCircle2,
   Handshake,
+  Mail,
   MapPin,
   PanelsTopLeft,
   Phone,
@@ -12,10 +13,12 @@ import {
   Truck,
 } from "lucide-react";
 
+import { CONTACT } from "@/lib/contact";
 import heroImage from "@/assets/hero.jpg";
 import gebaeudereinigungImage from "@/assets/gebaeudereinigung.jpg";
 import staubschutzwandImage from "@/assets/staubschutzwand.jpg";
 import entruempelungImage from "@/assets/entruempelung.jpg";
+
 
 const title = "Dienstleistungsservice Hechingen | Gebäudereinigung & Entrümpelung";
 const description =
