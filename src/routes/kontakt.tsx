@@ -107,7 +107,7 @@ function KontaktPage() {
                 autoComplete="name"
                 className={inputClass}
               />
-              {errors.name && <p className="mt-1.5 text-sm text-destructive">{errors.name}</p>}
+              {errors['name'] && <p className="mt-1.5 text-sm text-destructive">{errors['name']}</p>}
             </div>
             <div className="grid gap-5 sm:grid-cols-2">
               <div>
@@ -122,7 +122,7 @@ function KontaktPage() {
                   autoComplete="email"
                   className={inputClass}
                 />
-                {errors.email && <p className="mt-1.5 text-sm text-destructive">{errors.email}</p>}
+                {errors['email'] && <p className="mt-1.5 text-sm text-destructive">{errors['email']}</p>}
               </div>
               <div>
                 <label htmlFor="phone" className="text-sm font-medium text-foreground">
@@ -136,7 +136,7 @@ function KontaktPage() {
                   autoComplete="tel"
                   className={inputClass}
                 />
-                {errors.phone && <p className="mt-1.5 text-sm text-destructive">{errors.phone}</p>}
+                {errors['phone'] && <p className="mt-1.5 text-sm text-destructive">{errors['phone']}</p>}
               </div>
             </div>
             <div>
@@ -151,8 +151,8 @@ function KontaktPage() {
                 placeholder="Worum geht es? Gebäudereinigung, Staubschutzwand-Bau oder Entrümpelung?"
                 className={inputClass}
               />
-              {errors.message && (
-                <p className="mt-1.5 text-sm text-destructive">{errors.message}</p>
+              {errors['message'] && (
+                <p className="mt-1.5 text-sm text-destructive">{errors['message']}</p>
               )}
             </div>
             <div className="rounded-md border border-border bg-secondary/50 p-4">
@@ -169,8 +169,8 @@ function KontaktPage() {
                   Datenschutzerklärung. *
                 </label>
               </div>
-              {errors.privacy && (
-                <p className="mt-2 text-sm text-destructive">{errors.privacy}</p>
+              {errors['privacy'] && (
+                <p className="mt-2 text-sm text-destructive">{errors['privacy']}</p>
               )}
             </div>
             <button
