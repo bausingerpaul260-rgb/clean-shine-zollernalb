@@ -81,6 +81,50 @@ const sections = [
   },
 ] as const;
 
+const specialAreas = [
+  {
+    icon: Gauge,
+    title: "Räume mit unterschiedlichen Luftdruckverhältnissen",
+    text: "Individuelle Staubschutzlösungen für Bereiche, in denen angrenzende Räume unterschiedliche Luftdruckverhältnisse aufweisen – je nach Anforderung vor Ort abgestimmt.",
+  },
+  {
+    icon: Layers,
+    title: "Abtrennung von Arbeits- und Schutzbereichen",
+    text: "Klare Trennung zwischen Arbeitsbereich und weiterhin genutzten Zonen, damit beide Bereiche voneinander abgeschottet bleiben.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Staubschutz bei laufendem Betrieb",
+    text: "Lösungen für Objekte, in denen während der Arbeiten weitergearbeitet oder gewohnt wird – mit möglichst geringer Beeinträchtigung des Betriebsablaufs.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Schutz angrenzender und sensibler Bereiche",
+    text: "Angrenzende Räume, Technikbereiche und empfindliche Einrichtungen werden nach Absprache gezielt vor Staub und Schmutz geschützt.",
+  },
+  {
+    icon: Layers,
+    title: "Renovierungs-, Umbau- und Sanierungsarbeiten",
+    text: "Staubschutzwände für Bauphasen jeder Größe – passgenau auf die örtlichen Gegebenheiten aufgebaut und auf Wunsch wieder zurückgebaut.",
+  },
+  {
+    icon: Gauge,
+    title: "Sensible Produktions- und Arbeitsbereiche",
+    text: "Abschottungen für Produktions- und Arbeitsbereiche, in denen Staub und Partikel besonders zuverlässig ferngehalten werden sollen.",
+  },
+  {
+    icon: Stethoscope,
+    title: "Anwendungen im Bereich der Medizintechnik",
+    text: "Individuelle Staubschutzlösungen für Anwendungen im Umfeld der Medizintechnik – jeweils nach Rücksprache und Anforderung geplant.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Reinraumbereiche und vergleichbare Umgebungen",
+    text: "Lösungen für Reinraumbereiche und vergleichbar sensible Umgebungen, bei denen eine kontrollierte Trennung der Bereiche erforderlich ist.",
+  },
+] as const;
+
+
 function LeistungenPage() {
   return (
     <>
