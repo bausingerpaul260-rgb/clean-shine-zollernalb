@@ -280,27 +280,58 @@ function Index() {
       </section>
 
       <section className="border-t border-border bg-primary">
-        <div className="container-page flex flex-col gap-6 py-14 sm:py-16 lg:flex-row lg:items-center lg:justify-between">
+        <div className="container-page flex flex-col gap-8 py-14 sm:py-16 lg:flex-row lg:items-center lg:justify-between">
           <div>
             <h2 className="font-display text-2xl font-extrabold text-primary-foreground sm:text-3xl">
-              Sie haben Fragen oder benötigen ein Angebot?
+              Sie benötigen zuverlässige Unterstützung?
             </h2>
             <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-primary-foreground/85">
-              Kontaktieren Sie uns gerne – wir melden uns zurück und besprechen Ihr Anliegen
-              persönlich.
+              Ob Gebäudereinigung, Staubschutzwand-Bau oder Entrümpelung – Bausinger Sabine
+              Dienstleistungsservice unterstützt Sie zuverlässig in Hechingen und im Zollernalbkreis.
+              Kontaktieren Sie uns gerne für Ihre Anfrage.
             </p>
+            <ul className="mt-6 space-y-2 text-sm text-primary-foreground/85">
+              <li>
+                {CONTACT.street} · {CONTACT.city}
+              </li>
+              <li>
+                <a href={CONTACT.phoneHref} className="hover:underline">
+                  {CONTACT.phone}
+                </a>
+              </li>
+              <li>
+                <a href={CONTACT.emailHref} className="break-all hover:underline">
+                  {CONTACT.email}
+                </a>
+              </li>
+            </ul>
           </div>
-          <div className="flex flex-col gap-3 sm:flex-row">
-            <Link
-              to="/kontakt"
+          <div className="flex w-full flex-col gap-3 sm:w-auto">
+            <a
+              href={CONTACT.phoneHref}
               className="inline-flex items-center justify-center gap-2 rounded-md bg-background px-6 py-3.5 text-sm font-semibold text-foreground transition-opacity hover:opacity-90"
             >
               <Phone className="h-4 w-4" />
-              Jetzt Kontakt aufnehmen
+              Jetzt anrufen
+            </a>
+            <a
+              href={CONTACT.emailHref}
+              className="inline-flex items-center justify-center gap-2 rounded-md border border-primary-foreground/40 px-6 py-3.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-foreground/10"
+            >
+              <Mail className="h-4 w-4" />
+              E-Mail schreiben
+            </a>
+            <Link
+              to="/kontakt"
+              className="inline-flex items-center justify-center gap-2 rounded-md border border-primary-foreground/40 px-6 py-3.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary-foreground/10"
+            >
+              Jetzt Anfrage senden
+              <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         </div>
       </section>
+
     </>
   );
 }
