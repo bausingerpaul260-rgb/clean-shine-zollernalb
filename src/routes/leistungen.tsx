@@ -1,10 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, CheckCircle2, Gauge, Layers, ShieldCheck, Stethoscope } from "lucide-react";
 
 import { PageHero } from "@/components/PageHero";
 import gebaeudereinigungImage from "@/assets/gebaeudereinigung.jpg";
 import staubschutzwandImage from "@/assets/staubschutzwand.jpg";
 import entruempelungImage from "@/assets/entruempelung.jpg";
+import reinraumImage from "@/assets/staubschutz-reinraum.jpg";
 
 const title = "Leistungen | Gebäudereinigung, Staubschutzwand & Entrümpelung Hechingen";
 const description =
@@ -80,6 +81,50 @@ const sections = [
   },
 ] as const;
 
+const specialAreas = [
+  {
+    icon: Gauge,
+    title: "Räume mit unterschiedlichen Luftdruckverhältnissen",
+    text: "Individuelle Staubschutzlösungen für Bereiche, in denen angrenzende Räume unterschiedliche Luftdruckverhältnisse aufweisen – je nach Anforderung vor Ort abgestimmt.",
+  },
+  {
+    icon: Layers,
+    title: "Abtrennung von Arbeits- und Schutzbereichen",
+    text: "Klare Trennung zwischen Arbeitsbereich und weiterhin genutzten Zonen, damit beide Bereiche voneinander abgeschottet bleiben.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Staubschutz bei laufendem Betrieb",
+    text: "Lösungen für Objekte, in denen während der Arbeiten weitergearbeitet oder gewohnt wird – mit möglichst geringer Beeinträchtigung des Betriebsablaufs.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Schutz angrenzender und sensibler Bereiche",
+    text: "Angrenzende Räume, Technikbereiche und empfindliche Einrichtungen werden nach Absprache gezielt vor Staub und Schmutz geschützt.",
+  },
+  {
+    icon: Layers,
+    title: "Renovierungs-, Umbau- und Sanierungsarbeiten",
+    text: "Staubschutzwände für Bauphasen jeder Größe – passgenau auf die örtlichen Gegebenheiten aufgebaut und auf Wunsch wieder zurückgebaut.",
+  },
+  {
+    icon: Gauge,
+    title: "Sensible Produktions- und Arbeitsbereiche",
+    text: "Abschottungen für Produktions- und Arbeitsbereiche, in denen Staub und Partikel besonders zuverlässig ferngehalten werden sollen.",
+  },
+  {
+    icon: Stethoscope,
+    title: "Anwendungen im Bereich der Medizintechnik",
+    text: "Individuelle Staubschutzlösungen für Anwendungen im Umfeld der Medizintechnik – jeweils nach Rücksprache und Anforderung geplant.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Reinraumbereiche und vergleichbare Umgebungen",
+    text: "Lösungen für Reinraumbereiche und vergleichbar sensible Umgebungen, bei denen eine kontrollierte Trennung der Bereiche erforderlich ist.",
+  },
+] as const;
+
+
 function LeistungenPage() {
   return (
     <>
@@ -131,6 +176,70 @@ function LeistungenPage() {
             </section>
           ))}
         </div>
+      </div>
+
+      <section
+        id="staubschutz-spezial"
+        className="scroll-mt-28 border-y border-border bg-foreground/[0.03] dark:bg-foreground/[0.06]"
+      >
+        <div className="container-page py-16 sm:py-24">
+          <div className="grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+                Spezialisierte Einsatzbereiche
+              </p>
+              <h2 className="mt-4 font-display text-2xl font-extrabold text-foreground sm:text-3xl lg:text-4xl">
+                Staubschutz für anspruchsvolle Bereiche
+              </h2>
+              <p className="mt-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
+                Individuelle Staubschutzlösungen für Bauarbeiten, Räume mit unterschiedlichen
+                Luftdruckverhältnissen und sensible Bereiche der Medizintechnik.
+              </p>
+              <p className="mt-4 text-[15px] leading-relaxed text-muted-foreground">
+                In solchen Projekten geht es häufig nicht nur um eine einfache Raumtrennung, sondern
+                um eine durchdachte Abschottung und eine kontrollierte Trennung verschiedener
+                Bereiche. Wir betrachten die Situation vor Ort und setzen die Abschottung je nach
+                Anforderung individuell um.
+              </p>
+            </div>
+            <figure className="overflow-hidden rounded-xl border border-border shadow-[var(--shadow-lift)]">
+              <img
+                src={reinraumImage}
+                alt="Staubschutz-Abschottung mit Folienwänden und Reißverschlusstür in einem technischen Produktionsbereich"
+                loading="lazy"
+                width={1280}
+                height={864}
+                className="h-full w-full object-cover"
+              />
+            </figure>
+          </div>
+
+          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {specialAreas.map((area) => (
+              <div
+                key={area.title}
+                className="rounded-xl border border-border bg-card p-6 shadow-[var(--shadow-card)]"
+              >
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-md bg-primary-soft text-primary">
+                  <area.icon className="h-5 w-5" />
+                </span>
+                <h3 className="mt-4 font-display text-base font-bold text-foreground">
+                  {area.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{area.text}</p>
+              </div>
+            ))}
+          </div>
+
+          <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
+            Hinweis: Umfang und Ausführung werden für jedes Projekt individuell abgestimmt. Sprechen
+            Sie uns gerne an, damit wir Ihre Anforderungen gemeinsam besprechen können.
+          </p>
+        </div>
+      </section>
+
+      <div className="container-page pb-16 sm:pb-24">
+
 
         <div className="mt-20 rounded-xl border border-border bg-secondary/60 p-8 text-center sm:p-12">
           <h2 className="font-display text-2xl font-extrabold text-foreground sm:text-3xl">
