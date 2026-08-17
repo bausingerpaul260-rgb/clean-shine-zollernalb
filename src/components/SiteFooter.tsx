@@ -2,6 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { Mail, MapPin, Phone } from "lucide-react";
 
 import { CONTACT } from "@/lib/contact";
+import logoMark from "@/assets/logo-mark.png";
 
 const pages = [
   { to: "/", label: "Startseite" },
@@ -17,9 +18,19 @@ export function SiteFooter() {
     <footer className="border-t border-border bg-secondary/60">
       <div className="container-page grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-3">
         <div>
-          <p className="font-display text-lg font-extrabold tracking-tight text-foreground">
-            {CONTACT.name}
-          </p>
+          <div className="flex items-center gap-3">
+            <img
+              src={logoMark}
+              alt="Logo Bausinger Sabine Dienstleistungsservice"
+              loading="lazy"
+              width={816}
+              height={816}
+              className="h-10 w-10 object-contain"
+            />
+            <p className="font-display text-lg font-extrabold tracking-tight text-foreground">
+              {CONTACT.name}
+            </p>
+          </div>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
             Gebäudereinigung, Staubschutzwand-Bau und Entrümpelung für private und gewerbliche
             Kunden in Hechingen und im Zollernalbkreis.
