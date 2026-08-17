@@ -1,10 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, CheckCircle2 } from "lucide-react";
+import { ArrowRight, CheckCircle2, Gauge, Layers, ShieldCheck, Stethoscope } from "lucide-react";
 
 import { PageHero } from "@/components/PageHero";
 import gebaeudereinigungImage from "@/assets/gebaeudereinigung.jpg";
 import staubschutzwandImage from "@/assets/staubschutzwand.jpg";
 import entruempelungImage from "@/assets/entruempelung.jpg";
+import reinraumImage from "@/assets/staubschutz-reinraum.jpg";
 
 const title = "Leistungen | Gebäudereinigung, Staubschutzwand & Entrümpelung Hechingen";
 const description =
