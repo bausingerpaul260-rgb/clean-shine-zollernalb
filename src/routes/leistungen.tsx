@@ -9,7 +9,7 @@ import reinraumImage from "@/assets/staubschutz-reinraum.jpg";
 
 const title = "Leistungen | Gebäudereinigung, Staubschutzwand & Entrümpelung Hechingen";
 const description =
-  "Unsere Leistungen im Zollernalbkreis: Gebäudereinigung, Staubschutzwand-Bau bei Bau- und Sanierungsarbeiten sowie Entrümpelung von Wohnungen, Kellern und Gewerberäumen.";
+  "Unsere Leistungen im Zollernalbkreis: Gebäudereinigung, Staubschutzwand-Bau – auch für Räume mit unterschiedlichen Luftdruckverhältnissen, Reinraum- und Medizintechnikbereiche – sowie Entrümpelung.";
 
 export const Route = createFileRoute("/leistungen")({
   head: () => ({
