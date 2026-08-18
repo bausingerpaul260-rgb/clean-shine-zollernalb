@@ -238,10 +238,8 @@ function LeistungenPage() {
         </div>
       </section>
 
-      <div className="container-page pb-16 sm:pb-24">
-
-
-        <div className="mt-20 rounded-xl border border-border bg-secondary/60 p-8 text-center sm:p-12">
+      <div className="container-page py-16 sm:py-24">
+        <div className="rounded-xl border border-border bg-secondary/60 p-8 text-center sm:p-12">
           <h2 className="font-display text-2xl font-extrabold text-foreground sm:text-3xl">
             Sie haben Fragen oder benötigen ein Angebot?
           </h2>
