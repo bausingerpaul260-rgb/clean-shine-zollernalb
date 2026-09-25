@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 
 import { CONTACT } from "@/lib/contact";
+import { Reveal } from "@/components/Reveal";
 import heroImage from "@/assets/hero.jpg";
 import gebaeudereinigungImage from "@/assets/gebaeudereinigung.jpg";
 import staubschutzwandImage from "@/assets/staubschutzwand-olive.jpg";
@@ -135,13 +136,13 @@ function Index() {
             <MapPin className="h-3.5 w-3.5" />
             Hechingen · Zollernalbkreis
           </p>
-          <h1 className="mt-6 max-w-4xl font-display text-3xl font-extrabold leading-[1.1] text-background sm:text-5xl lg:text-6xl">
+          <h1 className="animate-hero mt-6 max-w-4xl font-display text-3xl font-extrabold leading-[1.1] text-background sm:text-5xl lg:text-6xl">
             Zuverlässiger Dienstleistungsservice in Hechingen und im Zollernalbkreis
           </h1>
           <p className="mt-5 text-base font-medium text-background/85 sm:text-xl">
             Gebäudereinigung · Staubschutzwand-Bau · Entrümpelung
           </p>
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+          <div className="animate-hero-delayed mt-9 flex flex-col gap-3 sm:flex-row">
             <Link
               to="/kontakt"
               className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-6 py-3.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
@@ -187,6 +188,7 @@ function Index() {
             </Link>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
+            {/* Vorteile blenden gestaffelt ein */}
             {benefits.map((b) => (
               <div
                 key={b.title}
