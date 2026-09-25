@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CheckCircle2, Handshake, MapPin, ShieldCheck } from "lucide-react";
 
 import { PageHero } from "@/components/PageHero";
+import { Reveal } from "@/components/Reveal";
 import heroImage from "@/assets/hero.jpg";
 
 const title = "Über uns | Bausinger Sabine Dienstleistungsservice Hechingen";
@@ -57,6 +58,7 @@ function UeberUnsPage() {
       />
 
       <section className="container-page py-16 sm:py-24">
+        <Reveal>
         <div className="grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16">
           <div>
             <h2 className="font-display text-2xl font-extrabold text-foreground sm:text-3xl">
@@ -97,6 +99,7 @@ function UeberUnsPage() {
             />
           </figure>
         </div>
+        </Reveal>
       </section>
 
       <section className="border-t border-border bg-secondary/50 py-16 sm:py-24">
@@ -105,19 +108,18 @@ function UeberUnsPage() {
             Was uns wichtig ist
           </h2>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {values.map((v) => (
-              <div
-                key={v.title}
-                className="rounded-lg border border-border bg-card p-6 shadow-[var(--shadow-card)]"
-              >
-                <span className="flex h-11 w-11 items-center justify-center rounded-md bg-primary-soft">
-                  <v.icon className="h-5 w-5 text-primary" />
-                </span>
-                <p className="mt-4 font-display text-base font-bold text-card-foreground">
-                  {v.title}
-                </p>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{v.text}</p>
-              </div>
+            {values.map((v, i) => (
+              <Reveal key={v.title} delay={i * 90} className="h-full">
+                <div className="card-lift h-full rounded-lg border border-border bg-card p-6 shadow-[var(--shadow-card)]">
+                  <span className="flex h-11 w-11 items-center justify-center rounded-md bg-primary-soft">
+                    <v.icon className="h-5 w-5 text-primary" />
+                  </span>
+                  <p className="mt-4 font-display text-base font-bold text-card-foreground">
+                    {v.title}
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{v.text}</p>
+                </div>
+              </Reveal>
             ))}
           </div>
         </div>

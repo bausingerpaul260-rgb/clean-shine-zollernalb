@@ -5,6 +5,7 @@ import { z } from "zod";
 
 import { PageHero } from "@/components/PageHero";
 import { CONTACT } from "@/lib/contact";
+import { Reveal } from "@/components/Reveal";
 
 const title = "Kontakt | Dienstleistungsservice Hechingen & Zollernalbkreis";
 const description =
@@ -82,7 +83,7 @@ function KontaktPage() {
       />
 
       <div className="container-page grid gap-12 py-16 sm:py-24 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
-        <section>
+        <Reveal as="section">
           <h2 className="font-display text-xl font-extrabold text-foreground sm:text-2xl">
             Anfrage senden
           </h2>
@@ -180,9 +181,9 @@ function KontaktPage() {
               Jetzt Anfrage senden
             </button>
           </form>
-        </section>
+        </Reveal>
 
-        <aside className="space-y-6">
+        <Reveal as="section" delay={120} className="space-y-6">
           <div className="rounded-xl border border-border bg-card p-6 shadow-[var(--shadow-card)] sm:p-8">
             <h2 className="font-display text-xl font-extrabold text-card-foreground">
               Direkter Kontakt
@@ -237,7 +238,7 @@ function KontaktPage() {
               Einsatz.
             </p>
           </div>
-        </aside>
+        </Reveal>
       </div>
     </>
   );

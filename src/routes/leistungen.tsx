@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, CheckCircle2, Gauge, Layers, ShieldCheck, Stethoscope } from "lucide-react";
 
 import { PageHero } from "@/components/PageHero";
+import { Reveal } from "@/components/Reveal";
 import gebaeudereinigungImage from "@/assets/gebaeudereinigung.jpg";
 import staubschutzwandImage from "@/assets/staubschutzwand-olive.jpg";
 import entruempelungImage from "@/assets/entruempelung.jpg";
@@ -138,6 +139,7 @@ function LeistungenPage() {
         <div className="space-y-20 sm:space-y-28">
           {sections.map((s, i) => (
             <section key={s.id} id={s.id} className="scroll-mt-28">
+              <Reveal>
               <div
                 className={`grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16 ${i % 2 === 1 ? "lg:[&>figure]:order-2" : ""}`}
               >
@@ -173,6 +175,7 @@ function LeistungenPage() {
                   </ul>
                 </div>
               </div>
+              </Reveal>
             </section>
           ))}
         </div>
@@ -215,19 +218,18 @@ function LeistungenPage() {
           </div>
 
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {specialAreas.map((area) => (
-              <div
-                key={area.title}
-                className="rounded-xl border border-border bg-card p-6 shadow-[var(--shadow-card)]"
-              >
-                <span className="inline-flex h-10 w-10 items-center justify-center rounded-md bg-primary-soft text-primary">
-                  <area.icon className="h-5 w-5" />
-                </span>
-                <h3 className="mt-4 font-display text-base font-bold text-foreground">
-                  {area.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{area.text}</p>
-              </div>
+            {specialAreas.map((area, i) => (
+              <Reveal key={area.title} delay={(i % 4) * 90} className="h-full">
+                <div className="card-lift h-full rounded-xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">
+                  <span className="inline-flex h-10 w-10 items-center justify-center rounded-md bg-primary-soft text-primary">
+                    <area.icon className="h-5 w-5" />
+                  </span>
+                  <h3 className="mt-4 font-display text-base font-bold text-foreground">
+                    {area.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{area.text}</p>
+                </div>
+              </Reveal>
             ))}
           </div>
 

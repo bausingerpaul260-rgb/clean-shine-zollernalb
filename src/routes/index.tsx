@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 
 import { CONTACT } from "@/lib/contact";
+import { Reveal } from "@/components/Reveal";
 import heroImage from "@/assets/hero.jpg";
 import gebaeudereinigungImage from "@/assets/gebaeudereinigung.jpg";
 import staubschutzwandImage from "@/assets/staubschutzwand-olive.jpg";
@@ -135,13 +136,13 @@ function Index() {
             <MapPin className="h-3.5 w-3.5" />
             Hechingen · Zollernalbkreis
           </p>
-          <h1 className="mt-6 max-w-4xl font-display text-3xl font-extrabold leading-[1.1] text-background sm:text-5xl lg:text-6xl">
+          <h1 className="animate-hero mt-6 max-w-4xl font-display text-3xl font-extrabold leading-[1.1] text-background sm:text-5xl lg:text-6xl">
             Zuverlässiger Dienstleistungsservice in Hechingen und im Zollernalbkreis
           </h1>
           <p className="mt-5 text-base font-medium text-background/85 sm:text-xl">
             Gebäudereinigung · Staubschutzwand-Bau · Entrümpelung
           </p>
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+          <div className="animate-hero-delayed mt-9 flex flex-col gap-3 sm:flex-row">
             <Link
               to="/kontakt"
               className="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-6 py-3.5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
@@ -187,17 +188,17 @@ function Index() {
             </Link>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
-            {benefits.map((b) => (
-              <div
-                key={b.title}
-                className="rounded-lg border border-border bg-card p-5 shadow-[var(--shadow-card)]"
-              >
-                <b.icon className="h-6 w-6 text-primary" />
-                <p className="mt-4 font-display text-base font-bold text-card-foreground">
-                  {b.title}
-                </p>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{b.text}</p>
-              </div>
+            {/* Vorteile blenden gestaffelt ein */}
+            {benefits.map((b, i) => (
+              <Reveal key={b.title} delay={i * 90} className="h-full">
+                <div className="card-lift h-full rounded-lg border border-border bg-card p-5 shadow-[var(--shadow-card)]">
+                  <b.icon className="h-6 w-6 text-primary" />
+                  <p className="mt-4 font-display text-base font-bold text-card-foreground">
+                    {b.title}
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{b.text}</p>
+                </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -212,19 +213,21 @@ function Index() {
             Drei Leistungsbereiche aus einer Hand
           </h2>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
-            {services.map((s) => (
+            {services.map((s, i) => (
+              <Reveal key={s.title} delay={i * 120} className="h-full">
               <article
-                key={s.title}
-                className="flex flex-col overflow-hidden rounded-lg border border-border bg-card shadow-[var(--shadow-card)]"
+                className="card-lift group flex h-full flex-col overflow-hidden rounded-lg border border-border bg-card shadow-[var(--shadow-card)]"
               >
-                <img
-                  src={s.image}
-                  alt={s.alt}
-                  loading="lazy"
-                  width={1280}
-                  height={864}
-                  className="h-48 w-full object-cover"
-                />
+                <div className="overflow-hidden">
+                  <img
+                    src={s.image}
+                    alt={s.alt}
+                    loading="lazy"
+                    width={1280}
+                    height={864}
+                    className="img-zoom h-48 w-full object-cover"
+                  />
+                </div>
                 <div className="flex flex-1 flex-col p-6">
                   <span className="flex h-11 w-11 items-center justify-center rounded-md bg-primary-soft">
                     <s.icon className="h-5 w-5 text-primary" />
@@ -245,12 +248,14 @@ function Index() {
                   </Link>
                 </div>
               </article>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
       <section className="container-page py-16 sm:py-24">
+        <Reveal>
         <div className="rounded-xl border border-border bg-card p-8 shadow-[var(--shadow-card)] sm:p-12">
           <div className="grid gap-8 lg:grid-cols-2 lg:items-center">
             <div>
@@ -285,6 +290,7 @@ function Index() {
             </ul>
           </div>
         </div>
+        </Reveal>
       </section>
 
       <section className="border-t border-border bg-primary">
