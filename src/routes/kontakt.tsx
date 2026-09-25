@@ -181,9 +181,9 @@ function KontaktPage() {
               Jetzt Anfrage senden
             </button>
           </form>
-        </section>
+        </Reveal>
 
-        <aside className="space-y-6">
+        <Reveal as="section" delay={120} className="space-y-6">
           <div className="rounded-xl border border-border bg-card p-6 shadow-[var(--shadow-card)] sm:p-8">
             <h2 className="font-display text-xl font-extrabold text-card-foreground">
               Direkter Kontakt
