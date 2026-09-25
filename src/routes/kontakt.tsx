@@ -5,6 +5,7 @@ import { z } from "zod";
 
 import { PageHero } from "@/components/PageHero";
 import { CONTACT } from "@/lib/contact";
+import { Reveal } from "@/components/Reveal";
 
 const title = "Kontakt | Dienstleistungsservice Hechingen & Zollernalbkreis";
 const description =
