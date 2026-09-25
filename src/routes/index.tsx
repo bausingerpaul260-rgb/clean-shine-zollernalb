@@ -290,6 +290,7 @@ function Index() {
             </ul>
           </div>
         </div>
+        </Reveal>
       </section>
 
       <section className="border-t border-border bg-primary">
