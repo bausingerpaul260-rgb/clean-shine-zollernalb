@@ -82,7 +82,7 @@ function KontaktPage() {
       />
 
       <div className="container-page grid gap-12 py-16 sm:py-24 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
-        <section>
+        <Reveal as="section">
           <h2 className="font-display text-xl font-extrabold text-foreground sm:text-2xl">
             Anfrage senden
           </h2>
