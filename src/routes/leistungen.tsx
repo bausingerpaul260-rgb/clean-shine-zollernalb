@@ -3,9 +3,9 @@ import { ArrowRight, CheckCircle2, Gauge, Layers, ShieldCheck, Stethoscope } fro
 
 import { PageHero } from "@/components/PageHero";
 import gebaeudereinigungImage from "@/assets/gebaeudereinigung.jpg";
-import staubschutzwandImage from "@/assets/staubschutzwand.jpg";
+import staubschutzwandImage from "@/assets/staubschutzwand-olive.jpg";
 import entruempelungImage from "@/assets/entruempelung.jpg";
-import reinraumImage from "@/assets/staubschutz-reinraum.jpg";
+import reinraumImage from "@/assets/staubschutz-reinraum-olive.jpg";
 
 const title = "Leistungen | Gebäudereinigung, Staubschutzwand & Entrümpelung Hechingen";
 const description =

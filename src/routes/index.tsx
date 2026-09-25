@@ -16,7 +16,7 @@ import {
 import { CONTACT } from "@/lib/contact";
 import heroImage from "@/assets/hero.jpg";
 import gebaeudereinigungImage from "@/assets/gebaeudereinigung.jpg";
-import staubschutzwandImage from "@/assets/staubschutzwand.jpg";
+import staubschutzwandImage from "@/assets/staubschutzwand-olive.jpg";
 import entruempelungImage from "@/assets/entruempelung.jpg";
 
 
