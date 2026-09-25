@@ -238,7 +238,7 @@ function KontaktPage() {
               Einsatz.
             </p>
           </div>
-        </aside>
+        </Reveal>
       </div>
     </>
   );
