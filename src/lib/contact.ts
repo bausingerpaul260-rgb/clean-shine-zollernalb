@@ -4,6 +4,6 @@ export const CONTACT = {
   city: "72379 Hechingen",
   phone: "+49 175 6667601",
   phoneHref: "tel:+491756667601",
-  email: "Bausinger.sabine@web.de",
-  emailHref: "mailto:Bausinger.sabine@web.de",
+  email: "s.bausinger.dienstleistungen@gmail.com",
+  emailHref: "mailto:s.bausinger.dienstleistungen@gmail.com",
 } as const;
