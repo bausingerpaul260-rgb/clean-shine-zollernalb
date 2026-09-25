@@ -248,12 +248,14 @@ function Index() {
                   </Link>
                 </div>
               </article>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
       <section className="container-page py-16 sm:py-24">
+        <Reveal>
         <div className="rounded-xl border border-border bg-card p-8 shadow-[var(--shadow-card)] sm:p-12">
           <div className="grid gap-8 lg:grid-cols-2 lg:items-center">
             <div>
