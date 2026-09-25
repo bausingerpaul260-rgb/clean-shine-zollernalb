@@ -189,17 +189,16 @@ function Index() {
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             {/* Vorteile blenden gestaffelt ein */}
-            {benefits.map((b) => (
-              <div
-                key={b.title}
-                className="rounded-lg border border-border bg-card p-5 shadow-[var(--shadow-card)]"
-              >
-                <b.icon className="h-6 w-6 text-primary" />
-                <p className="mt-4 font-display text-base font-bold text-card-foreground">
-                  {b.title}
-                </p>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{b.text}</p>
-              </div>
+            {benefits.map((b, i) => (
+              <Reveal key={b.title} delay={i * 90} className="h-full">
+                <div className="card-lift h-full rounded-lg border border-border bg-card p-5 shadow-[var(--shadow-card)]">
+                  <b.icon className="h-6 w-6 text-primary" />
+                  <p className="mt-4 font-display text-base font-bold text-card-foreground">
+                    {b.title}
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{b.text}</p>
+                </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -214,19 +213,21 @@ function Index() {
             Drei Leistungsbereiche aus einer Hand
           </h2>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
-            {services.map((s) => (
+            {services.map((s, i) => (
+              <Reveal key={s.title} delay={i * 120} className="h-full">
               <article
-                key={s.title}
-                className="flex flex-col overflow-hidden rounded-lg border border-border bg-card shadow-[var(--shadow-card)]"
+                className="card-lift group flex h-full flex-col overflow-hidden rounded-lg border border-border bg-card shadow-[var(--shadow-card)]"
               >
-                <img
-                  src={s.image}
-                  alt={s.alt}
-                  loading="lazy"
-                  width={1280}
-                  height={864}
-                  className="h-48 w-full object-cover"
-                />
+                <div className="overflow-hidden">
+                  <img
+                    src={s.image}
+                    alt={s.alt}
+                    loading="lazy"
+                    width={1280}
+                    height={864}
+                    className="img-zoom h-48 w-full object-cover"
+                  />
+                </div>
                 <div className="flex flex-1 flex-col p-6">
                   <span className="flex h-11 w-11 items-center justify-center rounded-md bg-primary-soft">
                     <s.icon className="h-5 w-5 text-primary" />
