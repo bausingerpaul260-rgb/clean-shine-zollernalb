@@ -7,6 +7,7 @@ import gebaeudereinigungImage from "@/assets/gebaeudereinigung.jpg";
 import staubschutzwandPraxisImage from "@/assets/staubschutzwand-praxis.jpg.asset.json";
 import staubschutzMedizinFlurImage from "@/assets/staubschutz-medizin-1.jpg.asset.json";
 import staubschutzMedizinHalleImage from "@/assets/staubschutz-medizin-2.jpg.asset.json";
+import entruempelungImage from "@/assets/entruempelung.jpg";
 
 const title = "Leistungen | Gebäudereinigung, Staubschutzwand & Entrümpelung Hechingen";
 const description =
