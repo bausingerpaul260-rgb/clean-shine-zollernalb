@@ -4,9 +4,9 @@ import { ArrowRight, CheckCircle2, Gauge, Layers, ShieldCheck, Stethoscope } fro
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
 import gebaeudereinigungImage from "@/assets/gebaeudereinigung.jpg";
-import staubschutzwandImage from "@/assets/staubschutzwand-olive.jpg";
-import entruempelungImage from "@/assets/entruempelung.jpg";
-import reinraumImage from "@/assets/staubschutz-reinraum-olive.jpg";
+import staubschutzwandPraxisImage from "@/assets/staubschutzwand-praxis.jpg.asset.json";
+import staubschutzMedizinFlurImage from "@/assets/staubschutz-medizin-1.jpg.asset.json";
+import staubschutzMedizinHalleImage from "@/assets/staubschutz-medizin-2.jpg.asset.json";
 
 const title = "Leistungen | Gebäudereinigung, Staubschutzwand & Entrümpelung Hechingen";
 const description =
@@ -60,8 +60,8 @@ const sections = [
       "Saubere und professionelle Ausführung",
       "Rückbau nach Abschluss der Arbeiten auf Wunsch",
     ],
-    image: staubschutzwandImage,
-    alt: "Aufgebaute Staubschutzwand mit Folie und Reißverschlusstür in einer Wohnung",
+    image: staubschutzwandPraxisImage,
+    alt: "Echtes Projektfoto: Staubschutzwand aus Folie mit Übergangstür und Abdichtung im Treppenhaus eines Gebäudes",
   },
   {
     id: "entruempelung",
