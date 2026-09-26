@@ -165,9 +165,10 @@ function KontaktPage() {
                   className="mt-1 h-4 w-4 shrink-0 accent-[var(--primary)]"
                 />
                 <label htmlFor="privacy" className="text-sm leading-relaxed text-muted-foreground">
-                  Ich bin damit einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage
-                  verarbeitet und gespeichert werden. Hinweise dazu finden Sie in der
-                  Datenschutzerklärung. *
+                  Ich habe die Hinweise zur Verarbeitung meiner Anfrage in der{" "}
+                  <a href="/datenschutz" className="text-primary underline hover:text-foreground" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>{" "}
+                  zur Kenntnis genommen. Die Nachricht wird erst beim Absenden in meinem
+                  E-Mail-Programm übermittelt. *
                 </label>
               </div>
               {errors['privacy'] && (
