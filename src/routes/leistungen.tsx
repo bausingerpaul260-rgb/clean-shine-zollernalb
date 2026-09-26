@@ -206,16 +206,28 @@ function LeistungenPage() {
                 Anforderung individuell um.
               </p>
             </div>
-            <figure className="overflow-hidden rounded-xl border border-border shadow-[var(--shadow-lift)]">
-              <img
-                src={reinraumImage}
-                alt="Staubschutz-Abschottung mit Folienwänden und Reißverschlusstür in einem technischen Produktionsbereich"
-                loading="lazy"
-                width={1280}
-                height={864}
-                className="h-full w-full object-cover"
-              />
-            </figure>
+            <div className="grid gap-4">
+              <figure className="overflow-hidden rounded-xl border border-border shadow-[var(--shadow-lift)]">
+                <img
+                  src={staubschutzMedizinHalleImage}
+                  alt="Echtes Projektfoto: großflächige Staubschutzwand aus Folie mit Metallständerwerk in einem technischen Bereich"
+                  loading="lazy"
+                  width={1600}
+                  height={1200}
+                  className="h-64 w-full object-cover sm:h-80 lg:h-[24rem]"
+                />
+              </figure>
+              <figure className="overflow-hidden rounded-xl border border-border shadow-[var(--shadow-lift)]">
+                <img
+                  src={staubschutzMedizinFlurImage}
+                  alt="Echtes Projektfoto: Staubschutz-Abschottung mit Metallständern und Folie entlang eines Flurs"
+                  loading="lazy"
+                  width={1200}
+                  height={1600}
+                  className="h-64 w-full object-cover sm:h-80 lg:h-[24rem]"
+                />
+              </figure>
+            </div>
           </div>
 
           <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
