@@ -149,8 +149,8 @@ function LeistungenPage() {
                     src={s.image}
                     alt={s.alt}
                     loading="lazy"
-                    width={1280}
-                    height={864}
+                    width={1500}
+                    height={2000}
                     className="h-full w-full object-cover"
                   />
                 </figure>
