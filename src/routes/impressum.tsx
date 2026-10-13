@@ -62,11 +62,13 @@ function ImpressumPage() {
               Weitere Pflichtangaben
             </h2>
             <p className="mt-3">
-              Umsatzsteuer-Identifikationsnummer bzw. Steuernummer: [Platzhalter – bitte ergänzen]
+              Umsatzsteuer-Identifikationsnummer: DE53086/38679
               <br />
-              Zuständige Aufsichtsbehörde / Kammer, sofern zutreffend: [Platzhalter – bitte ergänzen]
+              Finanzamt: Finanzamt Balingen
               <br />
-              Verantwortlich für den Inhalt: [Platzhalter – bitte ergänzen]
+              Gerichtsstand: Amtsgericht Hechingen
+              <br />
+              Verantwortlich für den Inhalt: Sabine Bausinger, Anschrift wie oben
             </p>
           </section>
           <section>
