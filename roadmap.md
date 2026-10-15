@@ -7,4 +7,3 @@
 Offen (wartet auf Angaben des Nutzers, kein Platzhalter im Code mehr):
 - Datenschutzerklärung: Name/Sitz des Hosting-Anbieters, Speicherort und Aufbewahrungsdauer der Server-Logfiles (vor Veröffentlichung anhand Hosting-Vertrag ergänzen)
 - Datenschutzerklärung: prüfen, ob der Hosting-Betrieb Cookies einsetzt
-- Google-Fonts-Einbindung rechtlich prüfen (oder Schriften lokal einbinden)

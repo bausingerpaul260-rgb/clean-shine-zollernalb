@@ -5,7 +5,7 @@ import { CONTACT } from "@/lib/contact";
 
 const title = "Datenschutz | Bausinger Sabine Dienstleistungsservice";
 const description =
-  "Datenschutzhinweise von Bausinger Sabine Dienstleistungsservice: Website-Aufruf, Google Fonts, Kontakt per E-Mail und Telefon sowie Ihre Rechte nach der DSGVO.";
+  "Datenschutzhinweise von Bausinger Sabine Dienstleistungsservice: Website-Aufruf, lokal eingebundene Schriftarten, Kontakt per E-Mail und Telefon sowie Ihre Rechte nach der DSGVO.";
 
 export const Route = createFileRoute("/datenschutz")({
   head: () => ({
@@ -67,23 +67,14 @@ function DatenschutzPage() {
             </p>
           </section>
           <section>
-            <h2 className="font-display text-xl font-bold text-foreground">3. Schriftarten von Google</h2>
+            <h2 className="font-display text-xl font-bold text-foreground">3. Schriftarten</h2>
             <p className="mt-3">
-              Diese Website lädt die Schriftarten „Manrope“ und „Source Sans 3“ von Google Fonts.
-              Beim Laden der Schriften stellt Ihr Browser eine Verbindung zu Servern von Google her.
-              Dabei können insbesondere Ihre IP-Adresse und technische Informationen über Ihren
-              Browser an Google übermittelt werden. Anbieter für Nutzerinnen und Nutzer im
-              Europäischen Wirtschaftsraum ist Google Ireland Limited, Gordon House, Barrow Street,
-              Dublin 4, Irland. Eine Verarbeitung durch Google außerhalb der EU, insbesondere in
-              den USA, kann nicht ausgeschlossen werden. Weitere Informationen finden Sie in der{" "}
-              <a className="text-primary hover:underline" href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a>.
-            </p>
-            <p className="mt-3">
-              Die Einbindung dient der einheitlichen Darstellung der Website. Als Rechtsgrundlage
-              kommt Art. 6 Abs. 1 lit. f DSGVO in Betracht. <strong className="font-semibold text-foreground">Vor
-              Veröffentlichung rechtlich prüfen:</strong> Ob diese externe Einbindung ohne
-              vorherige Einwilligung zulässig ist. Datenschutzfreundlicher wäre eine lokale
-              Bereitstellung der Schriftarten ohne Verbindung zu Google beim Seitenaufruf.
+              Diese Website verwendet die Schriftarten „Manrope“ und „Source Sans 3“. Die
+              Schriftdateien werden <strong className="font-semibold text-foreground">lokal auf
+              unserem Hosting bereitgestellt</strong> und beim Seitenaufruf direkt von dieser
+              Website geladen. Es findet <strong className="font-semibold text-foreground">keine
+              Verbindung zu Servern von Google oder anderen Schriftanbietern</strong> statt, und es
+              werden zu diesem Zweck keine personenbezogenen Daten an Dritte übermittelt.
             </p>
           </section>
           <section>
@@ -150,9 +141,9 @@ function DatenschutzPage() {
           </section>
           <p className="border-t border-border pt-6 text-sm">
             Diese Erklärung beschreibt die derzeit im Website-Code erkennbaren Vorgänge. Die
-            Angaben zum Hosting und zur externen Schrift-Einbindung müssen vor Veröffentlichung
-            anhand der tatsächlichen Verträge und Einstellungen überprüft und ergänzt werden;
-            eine individuelle rechtliche Prüfung wird dadurch nicht ersetzt.
+            Angaben zum Hosting müssen vor Veröffentlichung anhand der tatsächlichen Verträge
+            und Einstellungen überprüft und ergänzt werden; eine individuelle rechtliche
+            Prüfung wird dadurch nicht ersetzt.
           </p>
         </div>
       </div>
