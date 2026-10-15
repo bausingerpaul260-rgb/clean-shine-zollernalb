@@ -5,7 +5,7 @@ import { CONTACT } from "@/lib/contact";
 
 const title = "Datenschutz | Bausinger Sabine Dienstleistungsservice";
 const description =
-  "Datenschutzhinweise von Bausinger Sabine Dienstleistungsservice: Website-Aufruf, Google Fonts, Kontakt per E-Mail und Telefon sowie Ihre Rechte nach der DSGVO.";
+  "Datenschutzhinweise von Bausinger Sabine Dienstleistungsservice: Website-Aufruf, lokal eingebundene Schriftarten, Kontakt per E-Mail und Telefon sowie Ihre Rechte nach der DSGVO.";
 
 export const Route = createFileRoute("/datenschutz")({
   head: () => ({
@@ -141,9 +141,9 @@ function DatenschutzPage() {
           </section>
           <p className="border-t border-border pt-6 text-sm">
             Diese Erklärung beschreibt die derzeit im Website-Code erkennbaren Vorgänge. Die
-            Angaben zum Hosting und zur externen Schrift-Einbindung müssen vor Veröffentlichung
-            anhand der tatsächlichen Verträge und Einstellungen überprüft und ergänzt werden;
-            eine individuelle rechtliche Prüfung wird dadurch nicht ersetzt.
+            Angaben zum Hosting müssen vor Veröffentlichung anhand der tatsächlichen Verträge
+            und Einstellungen überprüft und ergänzt werden; eine individuelle rechtliche
+            Prüfung wird dadurch nicht ersetzt.
           </p>
         </div>
       </div>
