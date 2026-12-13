@@ -59,11 +59,19 @@ function DatenschutzPage() {
               lit. f DSGVO. Unser berechtigtes Interesse liegt im sicheren Betrieb der Website.
             </p>
             <p className="mt-3">
-              Der Hosting-Anbieter verarbeitet diese Daten in unserem Auftrag, soweit eine
-              Auftragsverarbeitung vorliegt. <strong className="font-semibold text-foreground">Vor
-              Veröffentlichung zu ergänzen:</strong> Name und Sitz des tatsächlich eingesetzten
-              Hosting-Anbieters, Speicherort und konkrete Aufbewahrungsdauer der Server-Logfiles.
-              Diese Angaben müssen anhand der Hosting-Vertragsunterlagen geprüft werden.
+              Diese Website wird von <strong className="font-semibold text-foreground">Lovable</strong>{" "}
+              gehostet und über dessen Infrastruktur ausgeliefert. Lovable verarbeitet die
+              Verbindungsdaten dabei in unserem Auftrag, soweit eine Auftragsverarbeitung
+              vorliegt. Eine aktuelle Übersicht der von Lovable eingesetzten
+              Unterauftragsverarbeiter finden Sie unter{" "}
+              <a className="break-all text-primary hover:underline" href="https://trust.lovable.dev/subprocessors" target="_blank" rel="noopener noreferrer">trust.lovable.dev/subprocessors</a>;
+              die Datenschutzerklärung von Lovable unter{" "}
+              <a className="break-all text-primary hover:underline" href="https://lovable.dev/privacy" target="_blank" rel="noopener noreferrer">lovable.dev/privacy</a>.
+            </p>
+            <p className="mt-3">
+              <strong className="font-semibold text-foreground">Noch zu ergänzen:</strong> die
+              konkrete Aufbewahrungsdauer der Server-Logfiles. Diese Angabe ist derzeit nicht
+              bekannt und wird vor Veröffentlichung anhand der Vertragsunterlagen ergänzt.
             </p>
           </section>
           <section>
@@ -110,13 +118,13 @@ function DatenschutzPage() {
           <section>
             <h2 className="font-display text-xl font-bold text-foreground">5. Cookies und Analyse</h2>
             <p className="mt-3">
-              Die Website verwendet nach dem derzeitigen Stand keine eigenen Analyse- oder
-              Marketingdienste und setzt hierfür keine Cookies ein. Für die technische
-              Auslieferung können durch den Hosting-Anbieter notwendige Technologien eingesetzt
-              werden. <strong className="font-semibold text-foreground">Vor Veröffentlichung
-              prüfen:</strong> ob der tatsächliche Hosting-Betrieb Cookies oder ähnliche
-              Technologien einsetzt und ob hierfür weitere Informationen oder eine Einwilligung
-              erforderlich sind.
+              Diese Website setzt selbst <strong className="font-semibold text-foreground">keine
+              Cookies</strong> und keine Analyse- oder Marketingdienste ein; ein Cookie-Banner ist
+              daher nicht erforderlich. Für die technische Auslieferung können durch den
+              Hosting-Betrieb technisch notwendige Technologien eingesetzt werden.{" "}
+              <strong className="font-semibold text-foreground">Vor Veröffentlichung prüfen:</strong>{" "}
+              ob Lovable beim Ausliefern der Website Cookies oder ähnliche Technologien einsetzt
+              und ob hierfür weitere Informationen erforderlich sind.
             </p>
           </section>
           <section>
@@ -141,9 +149,11 @@ function DatenschutzPage() {
           </section>
           <p className="border-t border-border pt-6 text-sm">
             Diese Erklärung beschreibt die derzeit im Website-Code erkennbaren Vorgänge. Die
-            Angaben zum Hosting müssen vor Veröffentlichung anhand der tatsächlichen Verträge
-            und Einstellungen überprüft und ergänzt werden; eine individuelle rechtliche
-            Prüfung wird dadurch nicht ersetzt.
+            Angaben zum Hosting beruhen auf der Dokumentation von Lovable. Die
+            Aufbewahrungsdauer der Zugriffsdaten sowie der Einsatz von Cookies durch den
+            Hosting-Betrieb müssen vor Veröffentlichung anhand der tatsächlichen Verträge und
+            Einstellungen überprüft werden; eine individuelle rechtliche Prüfung wird dadurch
+            nicht ersetzt.
           </p>
         </div>
       </div>
