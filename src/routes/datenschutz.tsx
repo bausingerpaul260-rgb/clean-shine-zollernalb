@@ -69,9 +69,13 @@ function DatenschutzPage() {
               <a className="break-all text-primary hover:underline" href="https://lovable.dev/privacy" target="_blank" rel="noopener noreferrer">lovable.dev/privacy</a>.
             </p>
             <p className="mt-3">
-              <strong className="font-semibold text-foreground">Noch zu ergänzen:</strong> die
-              konkrete Aufbewahrungsdauer der Server-Logfiles. Diese Angabe ist derzeit nicht
-              bekannt und wird vor Veröffentlichung anhand der Vertragsunterlagen ergänzt.
+              Die Domain dieser Website ist bei der{" "}
+              <strong className="font-semibold text-foreground">STRATO GmbH</strong>, Otto-Ostrowski-Straße 7,
+              10249 Berlin, registriert. Beim Aufruf der Website über diese Domain wird der Name
+              der Domain über das Domain Name System (DNS) in die Adresse des Servers aufgelöst;
+              die eigentlichen Inhalte der Website werden ausschließlich über das Hosting von
+              Lovable ausgeliefert. Informationen zum Datenschutz bei STRATO finden Sie unter{" "}
+              <a className="break-all text-primary hover:underline" href="https://www.strato.de/datenschutz/" target="_blank" rel="noopener noreferrer">strato.de/datenschutz</a>.
             </p>
           </section>
           <section>
@@ -118,13 +122,26 @@ function DatenschutzPage() {
           <section>
             <h2 className="font-display text-xl font-bold text-foreground">5. Cookies und Analyse</h2>
             <p className="mt-3">
-              Diese Website setzt selbst <strong className="font-semibold text-foreground">keine
-              Cookies</strong> und keine Analyse- oder Marketingdienste ein; ein Cookie-Banner ist
-              daher nicht erforderlich. Für die technische Auslieferung können durch den
-              Hosting-Betrieb technisch notwendige Technologien eingesetzt werden.{" "}
-              <strong className="font-semibold text-foreground">Vor Veröffentlichung prüfen:</strong>{" "}
-              ob Lovable beim Ausliefern der Website Cookies oder ähnliche Technologien einsetzt
-              und ob hierfür weitere Informationen erforderlich sind.
+              Diese Website setzt <strong className="font-semibold text-foreground">keine
+              Marketing- oder Werbedienste</strong> ein. Unser Hosting-Anbieter setzt ein
+              technisch notwendiges Cookie. Es stellt sicher, dass jede aufgerufene Seite aus
+              derselben Version der Website stammt, enthält keine Informationen über Sie und läuft
+              innerhalb von 7 Tagen ab. Rechtsgrundlage ist § 25 Abs. 2 TDDDG sowie Art. 6 Abs. 1
+              lit. f DSGVO.
+            </p>
+            <p className="mt-3">
+              Für eine anonyme Besucherstatistik nutzen wir die Analysefunktion von Lovable. Sie
+              verwendet keine Cookies, speichert nichts auf Ihrem Gerät, speichert keine
+              IP-Adressen und identifiziert Sie nicht. Erfasst werden die aufgerufenen Seiten, von
+              welcher Seite Sie gekommen sind, Ihr Land, Browser, Betriebssystem und Gerätetyp,
+              die Verweildauer, die Ladegeschwindigkeit der Seiten, Fehler sowie Klicks auf
+              Schaltflächen und Links. Klicks und andere Aktionen erfassen wir für alle
+              Besucher, sofern Ihr Browser kein „Global Privacy Control“-Signal sendet.
+              Detaillierte Daten werden 90 Tage, tägliche Zusammenfassungen ein Jahr gespeichert.
+              Lovable erhebt diese Daten für uns; wie Lovable damit umgeht, erklärt die{" "}
+              <a className="text-primary hover:underline" href="https://lovable.dev/privacy" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Lovable</a>.
+              Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der
+              Verbesserung unseres Angebots).
             </p>
           </section>
           <section>
@@ -149,11 +166,8 @@ function DatenschutzPage() {
           </section>
           <p className="border-t border-border pt-6 text-sm">
             Diese Erklärung beschreibt die derzeit im Website-Code erkennbaren Vorgänge. Die
-            Angaben zum Hosting beruhen auf der Dokumentation von Lovable. Die
-            Aufbewahrungsdauer der Zugriffsdaten sowie der Einsatz von Cookies durch den
-            Hosting-Betrieb müssen vor Veröffentlichung anhand der tatsächlichen Verträge und
-            Einstellungen überprüft werden; eine individuelle rechtliche Prüfung wird dadurch
-            nicht ersetzt.
+            Angaben zum Hosting beruhen auf der Dokumentation von Lovable. Eine
+            individuelle rechtliche Prüfung wird dadurch nicht ersetzt.
           </p>
         </div>
       </div>
