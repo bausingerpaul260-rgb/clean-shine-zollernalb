@@ -17,7 +17,7 @@ import { CONTACT } from "@/lib/contact";
 import { Reveal } from "@/components/Reveal";
 import heroImage from "@/assets/hero.jpg";
 import gebaeudereinigungImage from "@/assets/gebaeudereinigung.jpg";
-import staubschutzwandImage from "@/assets/staubschutzwand-olive.jpg";
+import staubschutzwandImage from "@/assets/staubschutzwand-praxis-clean.jpg.asset.json";
 import entruempelungImage from "@/assets/entruempelung.jpg";
 
 
@@ -82,8 +82,8 @@ const services = [
     icon: PanelsTopLeft,
     title: "Staubschutzwand-Bau",
     text: "Aufbau von Staubschutzwänden zum Schutz angrenzender Bereiche bei Bau-, Renovierungs- und Sanierungsarbeiten – sauber und professionell ausgeführt.",
-    image: staubschutzwandImage,
-    alt: "Aufgebaute Staubschutzwand mit Folie und Reißverschlusstür in einer Wohnung",
+    image: staubschutzwandImage.url,
+    alt: "Echtes Projektfoto: Staubschutzwand mit Übergangstür im Treppenhaus eines Gebäudes",
     hash: "staubschutzwand",
   },
   {
