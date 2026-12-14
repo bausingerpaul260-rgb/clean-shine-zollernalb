@@ -4,9 +4,6 @@ import { ArrowRight, CheckCircle2, Gauge, Layers, ShieldCheck, Stethoscope } fro
 import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
 import gebaeudereinigungImage from "@/assets/gebaeudereinigung.jpg";
-import staubschutzwandPraxisImage from "@/assets/staubschutzwand-praxis-clean.jpg.asset.json";
-import staubschutzMedizinFlurImage from "@/assets/staubschutz-medizin-1.jpg.asset.json";
-import staubschutzMedizinHalleImage from "@/assets/staubschutz-medizin-2.jpg.asset.json";
 import entruempelungImage from "@/assets/entruempelung.jpg";
 
 const title = "Leistungen | Gebäudereinigung, Staubschutzwand & Entrümpelung Hechingen";
@@ -61,7 +58,7 @@ const sections = [
       "Saubere und professionelle Ausführung",
       "Rückbau nach Abschluss der Arbeiten auf Wunsch",
     ],
-    image: staubschutzwandPraxisImage.url,
+    image: "/images/staubschutzwand-praxis-clean.png",
     alt: "Echtes Projektfoto: Staubschutzwand aus Folie mit Übergangstür und Abdichtung im Treppenhaus eines Gebäudes",
   },
   {
@@ -209,7 +206,7 @@ function LeistungenPage() {
             <div className="grid gap-4">
               <figure className="overflow-hidden rounded-xl border border-border shadow-[var(--shadow-lift)]">
                 <img
-                  src={staubschutzMedizinHalleImage.url}
+                  src="/images/staubschutz-medizin-2.jpg"
                   alt="Echtes Projektfoto: großflächige Staubschutzwand aus Folie mit Metallständerwerk in einem technischen Bereich"
                   loading="lazy"
                   width={1600}
@@ -219,7 +216,7 @@ function LeistungenPage() {
               </figure>
               <figure className="overflow-hidden rounded-xl border border-border shadow-[var(--shadow-lift)]">
                 <img
-                  src={staubschutzMedizinFlurImage.url}
+                  src="/images/staubschutz-medizin-1.jpg"
                   alt="Echtes Projektfoto: Staubschutz-Abschottung mit Metallständern und Folie entlang eines Flurs"
                   loading="lazy"
                   width={1200}
